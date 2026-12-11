@@ -1,0 +1,8 @@
+#ESQUEMAS
+[] Agregar esquemas
+[] Poder practicar los esquemas
+
+#CASOS DE FB
+[] Que al presionar un caso muestre sus 4 variantes y sus soluciones
+[] Filtrar casos por número de slices
+[] Buscador de casos

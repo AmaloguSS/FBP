@@ -3,8 +3,10 @@ import { HttpClient } from '@angular/common/http';
 
 interface Case {
   name: string;
+  subname: string;
   image: string;
   solution: string;
+  ops: number;
 }
 
 @Component({

@@ -2,12 +2,16 @@
 
     @for (item of cases(); track item.name) {
 
-        <div class="card">
+        <div class="card" [class.card-0]="item.ops === 0" [class.card-1]="item.ops === 1" [class.card-2]="item.ops === 2" [class.card-3]="item.ops === 3" [class.card-4]="item.ops === 4">
             <span class="case-name">
                 {{ item.name }}
             </span>
+
+            <span class="case-subname">
+                {{ item.subname }}
+            </span>
             
-            <img [src]="item.image" [alt]="item.name" width="100">
+            <img class="case-image" [src]="item.image" [alt]="item.name" width="100">
             
             <span class="case-solution">
                 {{ item.solution }}       

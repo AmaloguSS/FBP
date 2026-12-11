@@ -1,14 +1,40 @@
+.cases {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
 .card {
-    background-color: crimson;
     border-radius: 10px;
     margin: 5px;
     padding: 5px;
-    width: auto;
+    width: 180px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    font-family: "Righteous", sans-serif;
+    color: white;
 }
 
+.card-0 {
+    background-color: #34A853;
+}
+
+.card-1 {
+    background-color: #45BFC4;
+}
+
+.card-2 {
+    background-color: #FFC107;
+}
+
+.card-3 {
+    background-color: #FF7900;
+}
+
+.card-4 {
+    background-color: crimson;
+}
 .cases {
     display: flex;
     flex-wrap: wrap;
@@ -22,7 +48,8 @@
     
 }
 
-.case-solution {
-    font-family: "Righteous", sans-serif;
-    color: white;
+.case-subname {
+    font-size: 0.5rem;
+    color: #DCE6F1;
+    margin-top: -5%;
 }

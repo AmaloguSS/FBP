@@ -1,25 +1,109 @@
 [
     {
         "name":"ABC",
+        "subname":"CDE, EFG, GHA",
         "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
-        "solution": "40/06"
+        "solution":"40/06",
+        "ops":1,
+        "group": false
     },
 
     {
         "name":"CBA",
+        "subname":"EDC, GFE, AHG",
         "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjA0LDAsMCwxKToyMDtyZ2JhKDAsMTAyLDIwNCwxKToyMSwzNTtyZ2JhKDI1NSwxNDAsMCwxKTozNg",
-        "solution":"0-1/1-2/2-1/0-2"
+        "solution":"0-1/1-2/2-1/0-2",
+        "ops":3,
+        "group": false
     },
 
     {
         "name":"OPI",
+        "subname":"IJK, KLM, MNO",
         "image":"https://squan-go.web.app/draw/api/?input=43%2F3%2F-16&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
-        "solution":"Done!"
+        "solution":"Done!",
+        "ops":0,
+        "group": false
     },
 
     {
         "name":"ABE",
+        "subname":"CDG, EFA, GHC",
         "image":"https://squan-go.web.app/draw/api/?input=0&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTksMjAsMjEsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIz",
-        "solution":"/63/04"
+        "solution":"/63/04",
+        "ops":2,
+        "group": false
+    },
+
+    {
+        "name": "ABG",
+        "subname": "CDA, EFC, GHE",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F2&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNiwxNywxOCwyMCwyMSwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMw",
+        "solution": "-20/-42/04",
+        "ops": 2,
+        "group": false
+    },
+
+    {
+        "name": "ABI",
+        "subname": "ABK, ABM, ABO",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F2&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNiwxNywxOCwyMCwyMSwyMywyNCwyNiwyNywyOCwyOSwzMCwzNCwzNSwzNjtyZ2JhKDI1NSwyNTUsMjU1LDEpOjMxO3JnYmEoMjA0LDAsMCwxKTozMjtyZ2JhKDAsMTAyLDIwNCwxKTozMw",
+        "solution": "6-4/04",
+        "ops": 1,
+        "group": true
+    },
+
+    {
+        "name": "CDI",
+        "subname": "CDK, CDM, CDO",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F5&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNiwxNywxOCwyMCwyMSwyMywyNCwyNiwyNywyOCwyOSwzMCwzNCwzNSwzNjtyZ2JhKDI1NSwyNTUsMjU1LDEpOjMxO3JnYmEoMjA0LDAsMCwxKTozMjtyZ2JhKDAsMTAyLDIwNCwxKTozMw",
+        "solution": "3-4/04",
+        "ops": 1,
+        "group": true
+    },
+
+    {
+        "name": "EFI",
+        "subname": "EFK, EFM, EFO",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F8&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNiwxNywxOCwyMCwyMSwyMywyNCwyNiwyNywyOCwyOSwzMCwzNCwzNSwzNjtyZ2JhKDI1NSwyNTUsMjU1LDEpOjMxO3JnYmEoMjA0LDAsMCwxKTozMjtyZ2JhKDAsMTAyLDIwNCwxKTozMw",
+        "solution": "0-4/04",
+        "ops": 1,
+        "group": true
+    },
+
+    {
+        "name": "GHI",
+        "subname": "GHK, GHM, GHO",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNiwxNywxOCwyMCwyMSwyMywyNCwyNiwyNywyOCwyOSwzMCwzNCwzNSwzNjtyZ2JhKDI1NSwyNTUsMjU1LDEpOjMxO3JnYmEoMjA0LDAsMCwxKTozMjtyZ2JhKDAsMTAyLDIwNCwxKTozMw",
+        "solution": "-3-4/04",
+        "ops": 1,
+        "group": true
+    },
+
+    {
+        "name": "ADC",
+        "subname": "CFE, EHG, GBA",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F2&pad=11&size=1000&gap=43&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDEwLDExLDEyLDEzLDE0LDE1LDE2LDE3LDE4LDIwLDIxLDIzLDI0LDI4LDI5LDMwLDMxLDMyLDMzLDM0LDM1LDM2O3JnYmEoMjU1LDI1NSwyNTUsMSk6OCwyNTtyZ2JhKDAsMTAyLDIwNCwxKTo5LDI3O3JnYmEoMjA0LDAsMCwxKToyNg",
+        "solution": "40/03/-1-1/04",
+        "ops": 3,
+        "group": false
+    },
+
+    {
+        "name": "ADE",
+        "subname": "CFG, EHA, GBC",
+        "image": "https://squan-go.web.app/draw/api/?input=16%2F-4-1%2F-24%2F2&pad=11&size=1000&gap=43&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDEwLDExLDEyLDEzLDE0LDE1LDE2LDE3LDE4LDIwLDIxLDIzLDI0LDI1LDI2LDI3LDMxLDMyLDMzLDM0LDM1LDM2O3JnYmEoMjU1LDI1NSwyNTUsMSk6OCwyODtyZ2JhKDAsMTAyLDIwNCwxKTo5LDMwO3JnYmEoMjA0LDAsMCwxKToyOQ",
+        "solution": "0-1/-54/-13",
+        "ops": 2,
+        "group": false
+    },
+
+    {
+        "name":"ADG",
+        "subname":"CFA, EHC, GBE",
+        "image":"https://squan-go.web.app/draw/api/?input=30&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE5LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMjAsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTYsMTcsMTgsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MjE7cmdiYSgyMDQsMCwwLDEpOjIz",
+        "solution":"-20/-36/-1-1/0-3/04",
+        "ops":4,
+        "group":false
     }
 ]
