@@ -6,8 +6,10 @@
     padding: 0px;
 }
 
-.nav-left {
+.nav-center {
+    display: flex;
     margin: 5px;
+    justify-content: center;
 }
 
 .fbp {
@@ -23,5 +25,13 @@
 }
 
 .fbp-b {
+    color: #45BFC4;
+}
+
+.fbp-p {
     color: crimson;
+}
+
+.fbp-f {
+    color: #FFC107;
 }

@@ -1,6 +1,21 @@
+<div class="filter-container">
+    <svg lucideListFilter></svg>
+
+    <select
+    class="filter"
+    (change)="sops.set($any($event.target).value === 'all' ? null : +$any($event.target).value)">
+        <option value="all">All</option>
+        <option value="0">0</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+    </select>
+</div>
+
 <div class="cases">
 
-    @for (item of cases(); track item.name) {
+    @for (item of filteredCases(); track item.name) {
 
         <div class="card" [class.card-0]="item.ops === 0" [class.card-1]="item.ops === 1" [class.card-2]="item.ops === 2" [class.card-3]="item.ops === 3" [class.card-4]="item.ops === 4">
             <span class="case-name">

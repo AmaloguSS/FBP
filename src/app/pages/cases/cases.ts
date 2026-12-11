@@ -1,5 +1,6 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit, signal, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { LucideListFilter } from '@lucide/angular';
 
 interface Case {
   name: string;
@@ -10,11 +11,12 @@ interface Case {
 }
 
 @Component({
-  imports: [],
+  imports: [LucideListFilter],
   selector: 'app-cases',
   styleUrl: './cases.css',
   templateUrl: './cases.html',
 })
+
 export class Cases implements OnInit {
 
   cases = signal<Case[]>([]);
@@ -34,4 +36,16 @@ export class Cases implements OnInit {
       }
     });
   }
+
+  sops = signal<number | null>(null);
+
+  filteredCases = computed(() => {
+    const selected = this.sops();
+
+    if (selected === null) {
+      return this.cases();
+    }
+
+    return this.cases().filter(item => item.ops === selected);
+  });
 }

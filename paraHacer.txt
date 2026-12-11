@@ -4,5 +4,5 @@
 
 #CASOS DE FB
 [] Que al presionar un caso muestre sus 4 variantes y sus soluciones
-[] Filtrar casos por número de slices
+[x] Filtrar casos por número de slices
 [] Buscador de casos
