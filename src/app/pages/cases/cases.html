@@ -1,0 +1,18 @@
+<div class="cases">
+
+    @for (item of cases(); track item.name) {
+
+        <div class="card">
+            <span class="case-name">
+                {{ item.name }}
+            </span>
+            
+            <img [src]="item.image" [alt]="item.name" width="100">
+            
+            <span class="case-solution">
+                {{ item.solution }}       
+            </span>
+        </div>
+
+    }
+</div>

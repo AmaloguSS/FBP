@@ -1,0 +1,28 @@
+.card {
+    background-color: crimson;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cases {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.case-name {
+    font-family: "Righteous", sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    
+}
+
+.case-solution {
+    font-family: "Righteous", sans-serif;
+    color: white;
+}

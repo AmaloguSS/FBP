@@ -1,0 +1,25 @@
+[
+    {
+        "name":"ABC",
+        "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "solution": "40/06"
+    },
+
+    {
+        "name":"CBA",
+        "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjA0LDAsMCwxKToyMDtyZ2JhKDAsMTAyLDIwNCwxKToyMSwzNTtyZ2JhKDI1NSwxNDAsMCwxKTozNg",
+        "solution":"0-1/1-2/2-1/0-2"
+    },
+
+    {
+        "name":"OPI",
+        "image":"https://squan-go.web.app/draw/api/?input=43%2F3%2F-16&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "solution":"Done!"
+    },
+
+    {
+        "name":"ABE",
+        "image":"https://squan-go.web.app/draw/api/?input=0&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTksMjAsMjEsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIz",
+        "solution":"/63/04"
+    }
+]
