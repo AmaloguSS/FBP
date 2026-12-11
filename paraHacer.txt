@@ -6,3 +6,7 @@
 [] Que al presionar un caso muestre sus 4 variantes y sus soluciones
 [x] Filtrar casos por número de slices
 [] Buscador de casos
+
+#GENERAL
+[] Agregar pll+1
+[] Agregar un home

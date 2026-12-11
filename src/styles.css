@@ -2,6 +2,11 @@
 
 @import 'tailwindcss';
 
+html {
+    min-height: 100%;
+}
+
 body {
     background-color: rgb(7, 19, 33);
+    min-height: 100vh;
 }
