@@ -1,21 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
 
-* {
-    box-sizing: border-box;
-    margin: 0px;
-    padding: 0px;
-}
-
-.nav-center {
-    display: flex;
+.nav-bar {
     margin: 5px;
+    display: flex;
     justify-content: center;
-    justify-self: center;
 }
 
 .fbp {
     font-family: "Righteous", sans-serif;
-    font-size: 2.4rem;
+    font-size: 2.5rem;
     font-weight: 400;
     line-height: 1;
     letter-spacing: -0.02em;

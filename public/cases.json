@@ -1,40 +1,36 @@
 [
     {
-        "name":"ABC",
-        "subname":"CDE, EFG, GHA",
-        "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
-        "solution":"40/06",
-        "ops":1,
+        "name": "ABC",
+        "subname": "CDE, EFG, GHA",
+        "image": "https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "solution": "40/06",
+        "ops": 1,
         "group": false
     },
-
     {
-        "name":"CBA",
-        "subname":"EDC, GFE, AHG",
-        "image":"https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjA0LDAsMCwxKToyMDtyZ2JhKDAsMTAyLDIwNCwxKToyMSwzNTtyZ2JhKDI1NSwxNDAsMCwxKTozNg",
-        "solution":"0-1/1-2/2-1/0-2",
-        "ops":3,
+        "name": "CBA",
+        "subname": "EDC, GFE, AHG",
+        "image": "https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjA0LDAsMCwxKToyMDtyZ2JhKDAsMTAyLDIwNCwxKToyMSwzNTtyZ2JhKDI1NSwxNDAsMCwxKTozNg",
+        "solution": "0-1/1-2/2-1/0-2",
+        "ops": 3,
         "group": false
     },
-
     {
-        "name":"OPI",
-        "subname":"IJK, KLM, MNO",
-        "image":"https://squan-go.web.app/draw/api/?input=43%2F3%2F-16&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
-        "solution":"Done!",
-        "ops":0,
+        "name": "OPI",
+        "subname": "IJK, KLM, MNO",
+        "image": "https://squan-go.web.app/draw/api/?input=43%2F3%2F-16&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "solution": "Done!",
+        "ops": 0,
         "group": false
     },
-
     {
-        "name":"ABE",
-        "subname":"CDG, EFA, GHC",
-        "image":"https://squan-go.web.app/draw/api/?input=0&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTksMjAsMjEsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIz",
-        "solution":"/63/04",
-        "ops":2,
+        "name": "ABE",
+        "subname": "CDG, EFA, GHC",
+        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTksMjAsMjEsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIz",
+        "solution": "/63/04",
+        "ops": 2,
         "group": false
     },
-
     {
         "name": "ABG",
         "subname": "CDA, EFC, GHE",
@@ -43,7 +39,6 @@
         "ops": 2,
         "group": false
     },
-
     {
         "name": "ABI",
         "subname": "ABK, ABM, ABO",
@@ -52,7 +47,6 @@
         "ops": 1,
         "group": true
     },
-
     {
         "name": "CDI",
         "subname": "CDK, CDM, CDO",
@@ -61,7 +55,6 @@
         "ops": 1,
         "group": true
     },
-
     {
         "name": "EFI",
         "subname": "EFK, EFM, EFO",
@@ -70,7 +63,6 @@
         "ops": 1,
         "group": true
     },
-
     {
         "name": "GHI",
         "subname": "GHK, GHM, GHO",
@@ -79,7 +71,6 @@
         "ops": 1,
         "group": true
     },
-
     {
         "name": "ADC",
         "subname": "CFE, EHG, GBA",
@@ -88,7 +79,6 @@
         "ops": 3,
         "group": false
     },
-
     {
         "name": "ADE",
         "subname": "CFG, EHA, GBC",
@@ -97,16 +87,14 @@
         "ops": 2,
         "group": false
     },
-
     {
-        "name":"ADG",
-        "subname":"CFA, EHC, GBE",
-        "image":"https://squan-go.web.app/draw/api/?input=30&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE5LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMjAsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTYsMTcsMTgsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MjE7cmdiYSgyMDQsMCwwLDEpOjIz",
-        "solution":"-20/-36/-1-1/0-3/04",
-        "ops":4,
-        "group":false
+        "name": "ADG",
+        "subname": "CFA, EHC, GBE",
+        "image": "https://squan-go.web.app/draw/api/?input=30&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE5LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMjAsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTYsMTcsMTgsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MjE7cmdiYSgyMDQsMCwwLDEpOjIz",
+        "solution": "-20/-36/-1-1/0-3/04",
+        "ops": 4,
+        "group": false
     },
-
     {
         "name": "ADI",
         "subname": "ADK, ADM, ADO",
@@ -115,7 +103,6 @@
         "ops": 3,
         "group": true
     },
-
     {
         "name": "CFI",
         "subname": "CFK, CFM, CFO",
@@ -124,7 +111,6 @@
         "ops": 3,
         "group": true
     },
-
     {
         "name": "EHI",
         "subname": "EHK, EHM, EHO",
@@ -133,7 +119,6 @@
         "ops": 3,
         "group": true
     },
-
     {
         "name": "GBI",
         "subname": "GBK, GBM, GBO",
@@ -142,7 +127,6 @@
         "ops": 3,
         "group": true
     },
-
     {
         "name": "AFC",
         "subname": "CHE, EBG, GDA",
@@ -151,7 +135,6 @@
         "ops": 3,
         "group": false
     },
-
     {
         "name": "AFE",
         "subname": "CHG, EBA, GDC",
@@ -160,7 +143,6 @@
         "ops": 3,
         "group": false
     },
-
     {
         "name": "AFG",
         "subname": "CHA, EBC, GDE",
@@ -169,7 +151,6 @@
         "ops": 2,
         "group": false
     },
-
     {
         "name": "AFI",
         "subname": "AFK, AFM, AFO",
@@ -178,7 +159,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "CHI",
         "subname": "CHK, CHM, CHO",
@@ -187,7 +167,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "EBI",
         "subname": "EBK, EBM, EBO",
@@ -196,7 +175,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "GDI",
         "subname": "GDK, GFM, GDO",
@@ -205,7 +183,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "AHC",
         "subname": "CBE, EDG, GFA",
@@ -214,7 +191,6 @@
         "ops": 3,
         "group": false
     },
-    
     {
         "name": "AHE",
         "subname": "CBG, EDA, GFC",
@@ -223,7 +199,6 @@
         "ops": 3,
         "group": false
     },
-    
     {
         "name": "AHI",
         "subname": "AHK, AHM, AHO",
@@ -232,7 +207,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "CBI",
         "subname": "CBK, CBM, CBO",
@@ -241,7 +215,6 @@
         "ops": 2,
         "group": true
     },
-    
     {
         "name": "EDI",
         "subname": "EDK, EDM, EDO",
@@ -250,7 +223,6 @@
         "ops": 2,
         "group": true
     },
-
     {
         "name": "GFI",
         "subname": "GFK, GFM, GFO",
