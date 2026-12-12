@@ -3,6 +3,7 @@
 .nav-bar {
     margin: 5px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
 }
 
@@ -13,6 +14,9 @@
     line-height: 1;
     letter-spacing: -0.02em;
     cursor: pointer;
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .fbp-b {
@@ -25,4 +29,21 @@
 
 .fbp-f {
     color: #FFC107;
+}
+
+.containerbb {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.containerb {
+    font-family: "Righteous", sans-serif;
+    color: white;
+}
+
+.boton {
+    cursor: pointer;
 }
