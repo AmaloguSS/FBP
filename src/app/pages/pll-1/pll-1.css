@@ -39,11 +39,16 @@
     margin-bottom: -25px;
 }
 
-.imga {
-    margin: -17px;
-    margin-bottom: -25px;
+.case-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
+.case-image svg {
+    max-width: 100%;
+    height: auto;
+}
 .solution {
     font-size: 1rem;
     margin-bottom: 5px;

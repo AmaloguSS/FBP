@@ -10,7 +10,7 @@
 
             <div class="card">
                 <span class="name">{{ c.name }}</span>
-                <img class="imga" [src]="`https://squan-go.web.app/draw/api/?input=${c.scramble}&pad=11&mode=inverse&size=1000&gap=40&orient=vertical&layer=top&hideSlice=1&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)`" [alt]="c.name">
+                <div class="case-image" [innerHTML]="c.svg"></div>
                 <span class="solution" [class.c]="c.esd === 1">{{ c.es }}</span>
                 <span class="solution" [class.c]="c.osd === 1">{{ c.os }}</span>
             </div>
