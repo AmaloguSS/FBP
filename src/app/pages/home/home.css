@@ -1,0 +1,42 @@
+.containerh {
+    color: white;
+    font-family: "Righteous", sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+    gap: 15px;
+}
+
+.pll1 {
+    background-color: crimson;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    padding: 5px;
+}
+
+.fbp {
+    background-color: crimson;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    padding: 5px;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: -5%;
+}
+
+.explain {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}

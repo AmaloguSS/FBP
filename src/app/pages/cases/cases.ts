@@ -38,7 +38,7 @@ export class Cases implements OnInit {
   ) { }
 
   ngOnInit(): void {
-    this.http.get<Case[]>('/cases.json').subscribe({
+    this.http.get<Case[]>('/fb.json').subscribe({
       next: (data) => {
 
         const casesWithSVG = data.map(item => {
