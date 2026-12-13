@@ -2,7 +2,7 @@
     {
         "name": "ABC",
         "subname": "CDE, EFG, GHA",
-        "image": "https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&mode=inverse&size=1000&gap=40&hideSlice=1&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDI1O3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjc7cmdiYSg3Nyw3Nyw3NywxKTozLDQsNSw2LDcsOCw5LDEwLDExLDEyLDEzLDE0LDE1LDIwLDIxLDIyLDIzLDI0LDI4LDI5LDMwLDMxLDMyLDMzLDM0LDM1LDM2LDM3LDM4LDM5O3JnYmEoMjU1LDE0MCwwLDEpOjE4O3JnYmEoMjA0LDAsMCwxKToyNg",
         "solution": "40/06",
         "ops": 1,
         "group": false
@@ -10,7 +10,7 @@
     {
         "name": "CBA",
         "subname": "EDC, GFE, AHG",
-        "image": "https://squan-go.web.app/draw/api/?input=43%2F-1&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjA0LDAsMCwxKToyMDtyZ2JhKDAsMTAyLDIwNCwxKToyMSwzNTtyZ2JhKDI1NSwxNDAsMCwxKTozNg",
+        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&mode=inverse&size=1000&gap=40&hideSlice=1&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKTowLDEsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMjIsMjMsMjQsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMjU1LDI1NSwxKToyLDE2LDE5O3JnYmEoMCwxMDIsMjA0LDEpOjMsMTcsMjE7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIw",
         "solution": "0-1/1-2/2-1/0-2",
         "ops": 3,
         "group": false
@@ -18,7 +18,7 @@
     {
         "name": "OPI",
         "subname": "IJK, KLM, MNO",
-        "image": "https://squan-go.web.app/draw/api/?input=43%2F3%2F-16&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKToxLDMsNSw3LDgsOSwxMCwxMSwxNCwxNSwxNywxOCwyMywyNCwyNiwyNywyOCwyOSwzMCwzMSwzMiwzMywzNywzOCwzOTtyZ2JhKDI1NSwyNTUsMjU1LDEpOjE5O3JnYmEoMjU1LDE0MCwwLDEpOjIx",
+        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&mode=inverse&size=1000&gap=40&hideSlice=1&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSg3Nyw3Nyw3NywxKTowLDEsMiwzLDQsNSw2LDcsOCw5LDEwLDExLDE0LDE1LDE2LDE3LDE4LDE5LDIwLDIxLDIyLDIzLDI0LDI1LDI2LDI3LDI4LDI5LDMwLDMxLDMyLDMz",
         "solution": "Done!",
         "ops": 0,
         "group": false
@@ -26,7 +26,7 @@
     {
         "name": "ABE",
         "subname": "CDG, EFA, GHC",
-        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&size=1000&orient=vertical&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKToyLDMsNCw1LDYsNyw4LDksMTAsMTEsMTIsMTMsMTQsMTUsMTksMjAsMjEsMjUsMjYsMjcsMjgsMjksMzAsMzEsMzIsMzMsMzQsMzUsMzYsMzcsMzgsMzk7cmdiYSgyNTUsMTQwLDAsMSk6MTg7cmdiYSgyMDQsMCwwLDEpOjIz",
+        "image": "https://squan-go.web.app/draw/api/?input=0&pad=11&mode=inverse&size=1000&gap=40&hideSlice=1&c=top%3Argba(77%2C77%2C77%2C1)%2Cbottom%3Argba(255%2C255%2C255%2C1)%2Cfront%3Argba(204%2C0%2C0%2C1)%2Cback%3Argba(255%2C140%2C0%2C1)%2Cleft%3Argba(0%2C102%2C204%2C1)%2Cborder%3Argba(0%2C0%2C0%2C1)&pc=cmdiYSgyNTUsMjU1LDI1NSwxKTowLDE2LDIyO3JnYmEoMCwxMDIsMjA0LDEpOjEsMTcsMjQ7cmdiYSg3Nyw3Nyw3NywxKTozLDQsNSw2LDcsOCw5LDEwLDExLDEyLDEzLDE0LDE1LDIwLDIxLDI1LDI2LDI3LDI4LDI5LDMwLDMxLDMyLDMzLDM0LDM1LDM2LDM3LDM4LDM5O3JnYmEoMjU1LDE0MCwwLDEpOjE4O3JnYmEoMjA0LDAsMCwxKToyMw",
         "solution": "/63/04",
         "ops": 2,
         "group": false

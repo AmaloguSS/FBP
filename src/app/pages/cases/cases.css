@@ -1,20 +1,68 @@
-.cases {
+.super-container {
+    font-family: "Righteous", sans-serif;
+    display: grid;
+    gap: 10px;
+    padding: 5px;
+    margin: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.uper-container {
+    grid-column: 1 / -1;
+    width: 100%;
     display: flex;
-    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 70%;
+}
+
+.options-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 20%;
+    display: flex;
     justify-content: center;
+}
+
+.filter-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}   
+
+.filter {
+    cursor: pointer;
+}
+
+.cases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 15px;
 }
 
 .card {
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
     border-radius: 10px;
-    margin: 5px;
-    padding: 5px;
-    width: 180px;
+    padding: 4px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    font-family: "Righteous", sans-serif;
-    color: white;
 }
 
 .card-0 {
@@ -38,31 +86,20 @@
 }
 
 .case-name {
-    font-family: "Righteous", sans-serif;
-    font-size: 1.5rem;
+    font-size: 3rem;
     color: white;
 }
 
 .case-subname {
-    font-size: 0.5rem;
+    font-size: 0.8rem;
     color: #DCE6F1;
     margin-top: -5%;
 }
 
-.filter-container {
-    background-color: white;
-    border-radius: 10px;
-    padding: 5px;
-    display: flex;
-    justify-content: center;
-    justify-self: right;
-    align-items: center;
-    width: auto;
-    margin-top: 5px;
-    margin-right: 4.2%;
-}   
+.case-image {
+    width: 280px;
+}
 
-.filter {
-    font-family: "Righteous", sans-serif;
-    cursor: pointer;
+.case-solution {
+    font-size: 1rem;
 }
