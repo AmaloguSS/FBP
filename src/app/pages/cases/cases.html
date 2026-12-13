@@ -43,7 +43,7 @@
                     {{ item.subname }}
                 </span>
                 
-                <img class="case-image" [src]="item.image" [alt]="item.name" width="100">
+                <div [innerHTML]="item.svg"></div>
                 
                 <span class="case-solution">
                     {{ item.solution }}       
