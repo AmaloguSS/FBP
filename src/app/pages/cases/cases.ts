@@ -47,7 +47,7 @@ export class Cases implements OnInit {
 
           const svg = sq1core.getSVG(
             sq1core.changeHexToIWant(hex),
-            200,
+            300,
             25,
             false,
             false,

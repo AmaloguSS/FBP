@@ -94,12 +94,10 @@
     font-size: 0.8rem;
     color: #DCE6F1;
     margin-top: -5%;
-}
-
-.case-image {
-    width: 280px;
+    margin-bottom: -14%;
 }
 
 .case-solution {
     font-size: 1rem;
+    margin-top: -10%;
 }
