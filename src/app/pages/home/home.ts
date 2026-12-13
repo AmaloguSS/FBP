@@ -5,8 +5,11 @@ import { sq1core } from '../../../../lib/drawScrambleCore.js';
 import { algToHex, invertScramble } from '../../../../lib/parseScramble.js';
 import SquanLib from '../../../../lib/squanlib.js';
 
+import { RouterLink } from '@angular/router';
+
+
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -25,7 +28,6 @@ export class Home implements OnInit {
   ngOnInit(): void {
 
     const { tlHex, blHex } = algToHex(this.scramble);
-
     const hex = tlHex + blHex;
 
     const svg1 = sq1core.getSingleLayerSVG(

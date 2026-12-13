@@ -2,19 +2,22 @@
 
     @for (item of sets(); track item.title) {
 
-        <div class="title">
+        <div class="title" (click)="toggleSet(item.title)">
             <h2>{{ item.title }}</h2>
+            <span>{{ openSet().includes(item.title) ? '−' : '+' }}</span>
         </div>
 
-        @for (c of item.cases; track c.name) {
+        @if (openSet().includes(item.title)) {
+            @for (c of item.cases; track c.name) {
 
-            <div class="card">
-                <span class="name">{{ c.name }}</span>
-                <div class="case-image" [innerHTML]="c.svg"></div>
-                <span class="solution" [class.c]="c.esd === 1">{{ c.es }}</span>
-                <span class="solution" [class.c]="c.osd === 1">{{ c.os }}</span>
-            </div>
+                <div class="card">
+                    <span class="name">{{ c.name }}</span>
+                    <div class="case-image" [innerHTML]="c.svg"></div>
+                    <span class="solution" [class.c]="c.esd === 1">{{ c.es }}</span>
+                    <span class="solution" [class.c]="c.osd === 1">{{ c.os }}</span>
+                </div>
 
+            }
         }
 
     }

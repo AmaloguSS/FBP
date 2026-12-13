@@ -40,6 +40,16 @@ export class Pll1 implements OnInit {
     private sanitizer: DomSanitizer
   ) { }
 
+  openSet = signal<string[]>([]);
+
+  toggleSet(title: string) {
+    this.openSet.update(current =>
+      current.includes(title)
+        ? current.filter(t => t !== title)
+        : [...current, title]
+    );
+  }
+
   ngOnInit(): void {
     this.http.get<Set[]>('/pll1.json').subscribe({
       next: (data) => {
@@ -73,6 +83,7 @@ export class Pll1 implements OnInit {
         }));
 
         this.sets.set(setsWithSVG);
+        this.openSet.set(setsWithSVG.map(set => set.title));
         this.loading.set(false);
       },
 
